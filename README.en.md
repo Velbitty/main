@@ -55,4 +55,4 @@ Update the documentation with the application's purpose, features, actual techno
 
 ## License
 
-The [license agreement](LICENSE.md) covers the documents in this repository and any software supplied under it. Only individual, private, non-commercial operation of the unmodified program is free. Other uses, including group and commercial use, require a paid license in advance.
+The [license agreement](LICENSE.md) covers the documents in this repository and any software supplied under it. Individual, private, non-commercial use and source code analysis are free. Business, group and commercial use, including work by freelancers and sole proprietors, requires a paid license in advance. Reverse engineering is prohibited even with a paid license.
