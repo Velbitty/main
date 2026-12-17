@@ -20,6 +20,7 @@ A repository under the Velvitty account. No application source, executable or de
 | --- | --- |
 | `README.md` | Repository status in Korean |
 | `README.en.md` | Repository status in English |
+| `LICENSE.md` | End user license agreement |
 
 ## Usage
 
@@ -34,7 +35,7 @@ There are no application installation or execution commands yet.
 
 ## Technical status
 
-The repository now contains two Markdown documents: the Korean and English READMEs. Its application specifications can therefore be described as follows.
+The repository contains two READMEs and a license agreement.
 
 | Area | Available information |
 | --- | --- |
@@ -54,4 +55,4 @@ Update the documentation with the application's purpose, features, actual techno
 
 ## License
 
-No separate `LICENSE` file or application license terms are currently registered.
+The [license agreement](LICENSE.md) covers the documents in this repository and any software supplied under it. Only individual, private, non-commercial operation of the unmodified program is free. Other uses, including group and commercial use, require a paid license in advance.
